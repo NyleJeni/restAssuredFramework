@@ -1,0 +1,24 @@
+16:38:06.744 [main] INFO  api.test.UserTests -  ********* Creating a User *********** 
+16:38:14.103 [main] INFO  api.test.UserTests -  ********* User Creation Successful *********** 
+16:38:14.207 [main] INFO  api.test.UserTests -  ********* Retrieving a user *********** 
+16:38:15.760 [main] INFO  api.test.UserTests -  ********* Retrieved Successfully *********** 
+16:38:15.774 [main] INFO  api.test.UserTests -  ********* Updation of a user *********** 
+16:38:17.646 [main] INFO  api.test.UserTests -  ********* User Updation Successful *********** 
+16:38:17.658 [main] INFO  api.test.UserTests -  ********* Deleting a User *********** 
+16:38:20.317 [main] INFO  api.test.UserTests -  ********* User Deletion Successful *********** 
+18:47:40.721 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* Creating a User *********** 
+18:47:47.530 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* User Creation Successful *********** 
+18:47:47.579 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* Retrieving a user *********** 
+18:47:49.016 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* Retrieved Successfully *********** 
+18:47:49.034 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* Updation of a user *********** 
+18:47:50.784 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* User Updation Successful *********** 
+18:47:50.804 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* Deleting a User *********** 
+18:47:52.661 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* User Deletion Successful *********** 
+13:20:48.864 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* Creating a User *********** 
+13:20:54.713 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* User Creation Successful *********** 
+13:20:54.775 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* Retrieving a user *********** 
+13:20:56.347 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* Retrieved Successfully *********** 
+13:20:56.353 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* Updation of a user *********** 
+13:20:57.865 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* User Updation Successful *********** 
+13:20:57.871 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* Deleting a User *********** 
+13:20:59.267 [main] INFO  api.test.UserTests_readingUrlfromProperties -  ********* User Deletion Successful *********** 

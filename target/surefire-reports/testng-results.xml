@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-21T13:20:46 IST" name="Suite" finished-at="2026-01-21T13:20:59 IST" duration-ms="12971">
+    <groups>
+    </groups>
+    <test started-at="2026-01-21T13:20:46 IST" name="Test" finished-at="2026-01-21T13:20:59 IST" duration-ms="12971">
+      <class name="api.test.UserTests_readingUrlfromProperties">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:api.test.UserTests_readingUrlfromProperties@dd8ba08]" started-at="2026-01-21T13:20:47 IST" name="setUp" finished-at="2026-01-21T13:20:48 IST" duration-ms="1817" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="createUser()[pri:1, instance:api.test.UserTests_readingUrlfromProperties@dd8ba08]" started-at="2026-01-21T13:20:48 IST" name="createUser" finished-at="2026-01-21T13:20:54 IST" duration-ms="5859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUser -->
+        <test-method signature="getUser()[pri:2, instance:api.test.UserTests_readingUrlfromProperties@dd8ba08]" started-at="2026-01-21T13:20:54 IST" name="getUser" finished-at="2026-01-21T13:20:56 IST" duration-ms="1574" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUser -->
+        <test-method signature="UpdatingUser()[pri:3, instance:api.test.UserTests_readingUrlfromProperties@dd8ba08]" started-at="2026-01-21T13:20:56 IST" name="UpdatingUser" finished-at="2026-01-21T13:20:57 IST" duration-ms="1513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- UpdatingUser -->
+        <test-method signature="deleteUser()[pri:4, instance:api.test.UserTests_readingUrlfromProperties@dd8ba08]" started-at="2026-01-21T13:20:57 IST" name="deleteUser" finished-at="2026-01-21T13:20:59 IST" duration-ms="1398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUser -->
+      </class> <!-- api.test.UserTests_readingUrlfromProperties -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
