@@ -12,7 +12,8 @@ import api.endpoints.endPointMethods;
 import api.payload.User;
 import io.restassured.response.Response;
 
-public class UserTests {
+public class UserTests 
+{
 	
 	
 	Faker faker;

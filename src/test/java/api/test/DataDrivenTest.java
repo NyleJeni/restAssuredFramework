@@ -28,6 +28,7 @@ public class DataDrivenTest
 		
 		Response res = endPointMethods.createUserEndpoint(userPayload);
 		Assert.assertEquals(res.getStatusCode(), 200);
+		
 	}
 	
     @Test(priority=2, dataProvider="UserNames", dataProviderClass=DataProviders.class)

@@ -4,7 +4,8 @@ import java.io.IOException;
 
 import org.testng.annotations.DataProvider;
 
-public class DataProviders {
+public class DataProviders
+{
 	
 	@DataProvider(name= "Data")
 	public String[][] getAllData() throws IOException

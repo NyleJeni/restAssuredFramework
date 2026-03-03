@@ -12,7 +12,8 @@ import api.endpoints.endPointMethods_ReadingUrlfromProperties;
 import api.payload.User;
 import io.restassured.response.Response;
 
-public class UserTests_readingUrlfromProperties {
+public class UserTests_readingUrlfromProperties 
+{
 	Faker faker;
 	User userPayload;
 	

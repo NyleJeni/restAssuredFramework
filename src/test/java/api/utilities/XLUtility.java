@@ -14,7 +14,8 @@ import org.apache.poi.xssf.usermodel.XSSFWorkbook;
  * fillRedColor arguments like sheetname rownum colnum*/
 
 
-public class XLUtility {
+public class XLUtility 
+{
 
     String path;
     FileInputStream fis;

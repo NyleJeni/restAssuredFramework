@@ -9,7 +9,8 @@ import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 
 
-public class endPointMethods {
+public class endPointMethods 
+{
 	
 	User user= new User();
 	
